@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Dashboard" />
+        <item
+            android:id="@+id/nav_clientes"
+            android:icon="@android:drawable/ic_menu_my_calendar"
+            android:title="Clientes" />
+        <item
+            android:id="@+id/nav_productos"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Productos" />
+        <item
+            android:id="@+id/nav_ventas"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Ventas" />
+        <item
+            android:id="@+id/nav_configuracion"
+            android:icon="@android:drawable/ic_menu_preferences"
+            android:title="Configuración" />
+    </group>
+
+</menu>
