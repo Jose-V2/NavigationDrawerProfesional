@@ -28,7 +28,7 @@
         android:id="@+id/txt_usuario"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Erik Pineda"
+        android:text="@string/user_name_placeholder"
         android:textColor="@color/white"
         android:textSize="14sp" />
 
@@ -36,7 +36,7 @@
         android:id="@+id/txt_correo"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="erik.pineda@techsolutions.com"
+        android:text="@string/user_email_placeholder"
         android:textColor="#BDC3C7"
         android:textSize="12sp" />
 
