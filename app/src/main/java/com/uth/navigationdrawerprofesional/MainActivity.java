@@ -83,6 +83,24 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
         } else if (id == R.id.nav_configuracion) {
             selectedFragment = new ConfiguracionFragment();
             setTitle("Configuración");
+        } else if (id == R.id.nav_cerrar_sesion) {
+
+            drawerLayout.closeDrawer(GravityCompat.START);
+
+
+            new androidx.appcompat.app.AlertDialog.Builder(this)
+                    .setTitle("Cerrar Sesión")
+                    .setMessage("¿Está seguro de que desea cerrar sesión?")
+                    .setPositiveButton("Sí", (dialog, which) -> {
+
+                        finishAffinity();
+                    })
+                    .setNegativeButton("Cancelar", (dialog, which) -> {
+                        dialog.dismiss();
+                    })
+                    .show();
+
+            return true;
         }
 
 
@@ -97,13 +115,4 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
         return true;
     }
 
-    @Override
-    public void onBackPressed() {
-
-        if (drawerLayout.isDrawerOpen(GravityCompat.START)) {
-            drawerLayout.closeDrawer(GravityCompat.START);
-        } else {
-            super.onBackPressed();
-        }
-    }
 }
