@@ -1,49 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="170dp"
-    android:background="?attr/colorPrimaryDark"
+    android:layout_height="180dp"
+    android:background="@color/navHeaderBackground"
     android:gravity="bottom"
     android:orientation="vertical"
-    android:padding="16dp"
-    android:theme="@style/ThemeOverlay.AppCompat.Dark">
-
+    android:padding="20dp">
 
     <ImageView
         android:id="@+id/img_logo"
-        android:layout_width="64dp"
-        android:layout_height="64dp"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
         android:layout_marginBottom="12dp"
         android:contentDescription="Logo de la empresa"
-        android:src="@android:drawable/ic_menu_gallery" />
-
+        android:src="@drawable/ic_company_logo" />
 
     <TextView
         android:id="@+id/txt_empresa"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="TechSolutions S.A."
-        android:textAppearance="@style/TextAppearance.AppCompat.Body1"
-        android:textColor="@android:color/white"
-        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:textSize="18sp"
         android:textStyle="bold" />
-
 
     <TextView
         android:id="@+id/txt_usuario"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Administrador Principal"
-        android:textColor="@android:color/white"
+        android:text="Erik Pineda"
+        android:textColor="@color/white"
         android:textSize="14sp" />
-
 
     <TextView
         android:id="@+id/txt_correo"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="admin@techsolutions.com"
-        android:textColor="#E0E0E0"
+        android:text="erik.pineda@techsolutions.com"
+        android:textColor="#BDC3C7"
         android:textSize="12sp" />
 
 </LinearLayout>

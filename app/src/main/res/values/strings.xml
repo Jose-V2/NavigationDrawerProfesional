@@ -1,6 +1,44 @@
 <resources>
     <string name="app_name">NavigationDrawerProfesional</string>
 
+    <!-- Navigation Drawer -->
     <string name="navigation_drawer_open">Abrir menú de navegación</string>
     <string name="navigation_drawer_close">Cerrar menú de navegación</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_message">¡Bienvenido de nuevo!</string>
+    <string name="company_name">TechSolutions S.A.</string>
+    <string name="simulated_date">Martes, 25 de Mayo, 2024</string>
+    <string name="clients_count_label">Clientes Registrados</string>
+    <string name="clients_count_value">1,245</string>
+    <string name="products_count_label">Productos Disponibles</string>
+    <string name="products_count_value">320</string>
+    <string name="sales_today_label">Ventas del Día</string>
+    <string name="sales_today_value">$14,500.00</string>
+
+    <!-- Clientes -->
+    <string name="title_clientes">Administración de Clientes</string>
+    <string name="desc_clientes">Gestione la base de datos de sus clientes, consulte historiales y actualice información de contacto desde este panel centralizado.</string>
+    <string name="btn_list_clientes">Ver Listado de Clientes</string>
+
+    <!-- Productos -->
+    <string name="title_productos">Control de Inventario</string>
+    <string name="desc_productos">Administre el stock de sus productos, categorías y precios. Mantenga su catálogo actualizado para optimizar sus ventas.</string>
+    <string name="btn_manage_catalog">Gestionar Catálogo</string>
+
+    <!-- Ventas -->
+    <string name="title_ventas">Registro de Ventas</string>
+    <string name="desc_ventas">Consulte el historial de transacciones, genere reportes diarios y analice el rendimiento comercial de su empresa.</string>
+    <string name="btn_new_sale">Nueva Venta</string>
+
+    <!-- Configuracion -->
+    <string name="title_config">Configuración General</string>
+    <string name="desc_config">Personalice las preferencias de la aplicación, gestione usuarios y configure los parámetros del sistema.</string>
+    <string name="btn_edit_profile">Editar Perfil</string>
+
+    <!-- Dialogs -->
+    <string name="logout_title">Cerrar Sesión</string>
+    <string name="logout_message">¿Está seguro de que desea salir de la aplicación?</string>
+    <string name="yes">Sí</string>
+    <string name="cancel">Cancelar</string>
 </resources>
